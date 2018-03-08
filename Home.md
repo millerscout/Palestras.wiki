@@ -1,1 +1,1 @@
- - [Organizando um projeto Legado](../Organizando-um-projeto-Legado)
+ - [[Organizando um projeto Legado|Organizando-um-projeto-Legado]]
